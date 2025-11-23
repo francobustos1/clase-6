@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Biblioteca Virtual Profesional</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>Biblioteca Virtual</h1>
+
+    <section class="form-section">
+        <h2>Agregar Autor</h2>
+        <input id="authorName" type="text" placeholder="Nombre del autor">
+        <button id="addAuthorBtn">Agregar Autor</button>
+    </section>
+
+    <section class="form-section">
+        <h2>Agregar Libro</h2>
+        <input id="bookTitle" type="text" placeholder="Título del libro">
+        <input id="bookAuthor" type="text" placeholder="Autor del libro">
+        <button id="addBookBtn">Agregar Libro</button>
+    </section>
+
+    <section class="form-section">
+        <h2>Buscar Libros</h2>
+        <input id="searchInput" type="text" placeholder="Buscar por título o autor">
+        <button id="searchBtn">Buscar</button>
+        <button id="showAllBtn">Mostrar Todo</button>
+    </section>
+
+    <section class="form-section">
+        <h2>Exportar JSON</h2>
+        <button id="exportBtn">Exportar Resumen</button>
+    </section>
+
+    <h2>Autores Registrados</h2>
+    <ul id="authorsList"></ul>
+
+    <h2>Libros Registrados</h2>
+    <ul id="booksList"></ul>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+body {
+    font-family: "Segoe UI", sans-serif;
+    margin: 0;
+    padding: 20px;
+    background: #f1f1f1;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.form-section {
+    background: #ffffff;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+input {
+    padding: 8px;
+    width: 220px;
+    margin-right: 10px;
+}
+
+button {
+    padding: 8px 12px;
+    background: #0077ff;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    cursor: pointer;
+}
+
+button.delete-btn {
+    background: #d9534f;
+}
+
+ul {
+    background: white;
+    padding: 10px;
+    min-height: 40px;
+    border-radius: 8px;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px;
+}
+
+.sub {
+    font-size: 0.8em;
+    color: #777;
+}
